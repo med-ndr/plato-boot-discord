@@ -1,0 +1,18 @@
+{
+  "name": "plato",
+  "version": "1.0.0",
+  "description": "Plato is a One Tap Discord bot for temporary voice channels, channel controls, and voice activity profiles.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node scripts/smoke.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "discord.js": "^14.19.3",
+    "dotenv": "^16.4.7"
+  },
+  "license": "MIT"
+}
