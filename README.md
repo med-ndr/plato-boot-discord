@@ -156,3 +156,110 @@ plato/
     ├── utils/
     ├── index.js
     └── voiceChannel.js
+```
+
+### Architecture
+- **Commands:** Slash command implementations.
+- **Components:** Interactive buttons, modals, and select menus.
+- **Config:** Application configuration.
+- **Database:** Database initialization, migrations, and models.
+- **Events:** Discord event listeners.
+- **Handlers:** Automatic command and event loading.
+- **Services:** Business logic and voice management.
+- **Utils:** Logging, permissions, embeds, and validation.
+
+---
+
+## Installation
+
+### Requirements
+- [Node.js](https://nodejs.org/) 22 or newer
+- npm
+- A Discord application and bot
+- A Discord server where you have permission to configure the bot
+
+### 1. Clone the repository
+```bash
+git clone [https://github.com/med-ndr/plato-boot-discord.git](https://github.com/med-ndr/plato-boot-discord.git)
+cd plato-boot-discord
+```
+
+### 2. Install dependencies
+```bash
+npm install
+```
+
+### 3. Configure environment variables
+Create a `.env` file in the project root:
+
+```env
+CLIENT_ID=your_discord_application_id
+GUILD_ID=your_discord_server_id
+DISCORD_TOKEN=your_bot_token
+```
+
+> Use the exact token variable name expected by `src/config/config.js` if it differs.  
+> **Important:** Never share your bot token or commit your `.env` file.
+
+### 4. Configure Discord Developer Portal
+1. Open the [Discord Developer Portal](https://discord.com/developers/applications).
+2. Select your application.
+3. Configure the required bot intents.
+4. Generate an invitation URL with the appropriate permissions.
+5. Invite Plato to your Discord server.
+
+### 5. Start the bot
+```bash
+npm start
+```
+
+---
+
+## Configuration
+
+After starting Plato, run the following command in your server:
+
+```text
+/setup
+```
+
+Configure the designated voice lobby and follow the bot's setup instructions. Once configured, members can join the lobby to create their own temporary voice channels.
+
+---
+
+## Development
+
+```bash
+# Start the bot
+npm start
+
+# Check the project
+npm run check
+```
+
+---
+
+## Database
+
+Plato uses **SQLite** to maintain persistent application data. The database architecture includes separate models for:
+- Channel information
+- Guild settings
+- Access lists
+- User preferences
+- Voice statistics
+
+Database migrations are handled through the dedicated migration system.
+
+---
+
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
+---
+
+<div align="center">
+  <strong>Plato</strong><br />
+  <em>One Tap. Full Control.</em><br />
+  Built with JavaScript and Discord.js.
+</div>
